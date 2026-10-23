@@ -1,5 +1,8 @@
 % Unofficial English KAKENHI Early-Career Scientists template.
-% Based on an English adaptation of kakenhiLaTeX; see THIRD_PARTY_NOTICES.md.
+% Independently adapted from the Japanese-form kakenhiLaTeX layout.
+% Not issued, approved, or endorsed by JSPS; not an official English translation.
+% Official English Word/PDF forms are available from JSPS.
+% See README.md and THIRD_PARTY_NOTICES.md for provenance and limitations.
 % Build with pLaTeX + dvipdfmx through latexmk, not pdfLaTeX.
 \documentclass[10pt,a4j,dvipdfmx]{jarticle}
 \input{pieces/form00_header}
@@ -21,6 +24,11 @@
 \usepackage{newtxtext,newtxmath}
 \usepackage[authoryear,round]{natbib}
 \renewcommand{\figurename}{Figure}
+
+% Keep the notice in distributed previews. Set false for your application PDF
+% after checking the official form and instructions for your application year.
+\newif\ifTemplateNotice
+\TemplateNoticetrue
 
 \begin{document}
 \input{pieces/p01_purpose_plan_00}

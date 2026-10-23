@@ -1,15 +1,20 @@
 # JSPS KAKENHI Wakate: Unofficial English LaTeX Template
 
-A blank English writing template for the uploaded research proposal document
-for KAKENHI Early-Career Scientists (Wakate / 若手研究), adapted from an
+A blank English LaTeX template for the uploaded research proposal document
+for KAKENHI Early-Career Scientists (Wakate / 若手研究). It independently adapts
+the structure and layout of the Japanese application form through an
 English-customized kakenhiLaTeX project.
 
-**Local draft for review. This package has not been published to GitHub.**
+**This is an unofficial, independently prepared template. It is not issued,
+approved, or endorsed by JSPS, and it is not an official English translation.**
 
 ## Official Forms and Version
 
 JSPS provides official English Word and PDF forms. This repository offers a
 LaTeX alternative, not an official form or an official JSPS endorsement.
+The form engine derives from the Japanese-form kakenhiLaTeX layout; English
+instruction PDFs were inherited from the adapted source project. Their
+inclusion does not make this LaTeX package an official JSPS document.
 
 - [Official JSPS application information](https://www.jsps.go.jp/english/e-grants/howtoapply.html)
 - [Official call and application forms](https://www.jsps.go.jp/j-grantsinaid/02_koubo/kiban.html)
@@ -23,7 +28,7 @@ the official documents for your application year before submission.
 ## Contents
 
 - `main.tex`: entry point, placeholder applicant details, and package settings.
-- `sections/`: three editable proposal sections with neutral placeholder text.
+- `sections/`: three editable proposal sections and a template notice.
 - `pieces/`: inherited form layout and section pagination.
 - `subject_headers/`: cropped English instruction headers as PDF.
 - `latexmkrc`: pLaTeX + dvipdfmx configuration.
@@ -62,6 +67,12 @@ build has not yet been independently tested.
 3. Use the subsection headings as examples, not mandatory official wording.
 4. Insert your own figures and verified references if required.
 5. Inspect the complete PDF before submission, including continuation pages.
+
+The distributed preview displays an unofficial-template notice directly below
+the `[SUMMARY]` heading. Keep it when sharing the blank template. For an actual
+application PDF, after checking the official requirements, change
+`\TemplateNoticetrue` to `\TemplateNoticefalse` in `main.tex`. This hides only
+the preview notice; it does not change the source comments or README disclaimer.
 
 The inherited layout allocates 4 pages for the research plan, 2 for ability and
 environment, and 1 for ethics. It pads unused space to preserve section page
