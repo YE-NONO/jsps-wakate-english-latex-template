@@ -1,0 +1,37 @@
+% Unofficial English KAKENHI Early-Career Scientists template.
+% Based on an English adaptation of kakenhiLaTeX; see THIRD_PARTY_NOTICES.md.
+% Build with pLaTeX + dvipdfmx through latexmk, not pdfLaTeX.
+\documentclass[10pt,a4j,dvipdfmx]{jarticle}
+\input{pieces/form00_header}
+\input{pieces/kakenhi7}
+\input{pieces/form01_header}
+\input{pieces/form02_2026_header}
+\input{pieces/form04_jsps_headers}
+\input{pieces/form04_wakate_header}
+
+% Replace these placeholders. The inherited engine uses Japanese macro names.
+\newcommand{\研究課題名}{Your Research Project Title}
+\newcommand{\研究機関名}{Your Institution}
+\newcommand{\研究代表者氏名}{Your Name}
+\newcommand{\研究期間の最終元号年度}{8}
+
+\usepackage{wrapfig}
+\usepackage[normalem]{ulem}
+\usepackage{enumitem}
+\usepackage{newtxtext,newtxmath}
+\usepackage[authoryear,round]{natbib}
+\renewcommand{\figurename}{Figure}
+
+\begin{document}
+\input{pieces/p01_purpose_plan_00}
+\input{sections/01-research-plan}
+\input{pieces/p01_purpose_plan_01}
+
+\input{pieces/p03_abilities_00}
+\input{sections/02-ability-environment}
+\input{pieces/p03_abilities_01}
+
+\input{pieces/p05_rights_00}
+\input{sections/03-ethics}
+\input{pieces/p05_rights_01}
+\end{document}
