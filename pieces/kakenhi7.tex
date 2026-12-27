@@ -470,6 +470,14 @@
 }
 
 
+% Center the wider S-21 instruction frame independently of the body text.
+\newcommand{\KLSubjectHeader}[1]{%
+	\noindent\makebox[\linewidth][c]{%
+		\includegraphics[width=1.03\linewidth,clip]{subject_headers/\KLYoshiki_#1.pdf}%
+	}\par
+	\vspace{2mm}%
+}
+
 \newcommand{\KLBeginSubject}[8]{%
 %----------------------------------------------------
 %	#1: subjectNo
@@ -510,10 +518,7 @@
 		\KLShumokuDefaultPageStyle{#8}{\様式}{\研究種目header}{#3}{#2}
 	}
 	
-	\noindent
-	\hspace{-3mm}
-	\includegraphics[width=1.03\linewidth,clip]{subject_headers/\KLYoshiki_#1.pdf}\par
-	\vspace{2mm}
+	\KLSubjectHeader{#1}%
 }
 
 \newcommand{\KLNullHeader}[5]{}
@@ -551,10 +556,7 @@
 	#7{#7}{\様式}{\研究種目header}{#3}{#2}
 	#8{#8}{\様式}{\研究種目header}{#3}{#2}
 	
-	\noindent
-	\hspace{-3mm}
-	\includegraphics[width=1.03\linewidth,clip]{subject_headers/\KLYoshiki_#1.pdf}\par
-	\vspace{2mm}
+	\KLSubjectHeader{#1}%
 }
 
 \newcommand{\KLEndSubject}[1]{%
