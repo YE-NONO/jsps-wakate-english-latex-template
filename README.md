@@ -1,16 +1,24 @@
 # JSPS KAKENHI Wakate — Unofficial English LaTeX Template
 
+**[Download ZIP](https://github.com/YE-NONO/jsps-wakate-english-latex-template/archive/refs/heads/main.zip)** (no GitHub account needed) · [Preview PDF](preview.pdf)
+
 **This is an independently prepared, unofficial English LaTeX template for
 KAKENHI Early-Career Scientists (Wakate / 若手研究).** JSPS has not issued,
 approved, or endorsed this template.
-
-Click **[Use this template](https://github.com/new?template_owner=YE-NONO&template_name=jsps-wakate-english-latex-template)** to create your own copy on GitHub.
 
 > I prepared this template for my own use and share it freely for reference, but I take no responsibility for any errors or problems arising from its use.
 
 I adapted the Japanese [kakenhiLaTeX](https://www2.yukawa.kyoto-u.ac.jp/kakenhiLaTeX/)
 layout to help applicants draft the part of the research proposal uploaded as
-Form S-21. [Preview the blank seven-page document](preview.pdf).
+Form S-21.
+
+## Getting started
+
+- **Overleaf** — Choose [New project → Existing project (.zip)](https://docs.overleaf.com/managing-projects-and-files/uploading-a-project) and upload the ZIP. If Overleaf keeps the outer folder, move its contents to the project root. Set `main.tex` as the main document, select **LaTeX**, and keep `latexmkrc` for pLaTeX and dvipdfmx.
+- **VS Code** — Unzip the download and open the folder containing `main.tex`. With Japanese TeX support installed, run `latexmk -pdfdvi main.tex` in the integrated terminal.
+- **GitHub** — Click **[Use this template](https://github.com/new?template_owner=YE-NONO&template_name=jsps-wakate-english-latex-template)** to create your own repository.
+
+The local build produces `main.pdf` and was tested with TeX Live 2026. Compilation on Overleaf has not been verified.
 
 ## Official forms and use of JSPS materials
 
@@ -43,26 +51,6 @@ not been certified for any application year.
 
 No personal proposal text, actual research figures, publication list, data,
 reviewer comments, or original Git history are included.
-
-## Local Build
-
-Install a TeX distribution with Japanese language support (tested locally with
-TeX Live 2026). From this directory run:
-
-```sh
-latexmk -pdfdvi main.tex
-```
-
-The output is `main.pdf`. The main document requires pLaTeX and dvipdfmx;
-pdfLaTeX, XeLaTeX, and LuaLaTeX are not drop-in replacements for this source.
-
-## Overleaf
-
-Upload the ZIP contents as a new project and set `main.tex` as the main
-document. Keep the supplied `latexmkrc`: it specifies the pLaTeX/dvipdfmx build
-pipeline. Start with the LaTeX compiler option and a TeX Live version with the
-required packages. This cleaned package has been tested locally; its Overleaf
-build has not yet been independently tested.
 
 ## Editing
 
