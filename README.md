@@ -4,6 +4,8 @@
 KAKENHI Early-Career Scientists (Wakate / 若手研究).** JSPS has not issued,
 approved, or endorsed this template.
 
+> I prepared this template for my own use and share it freely for reference, but I take no responsibility for any errors or problems arising from its use.
+
 I adapted the Japanese [kakenhiLaTeX](https://www2.yukawa.kyoto-u.ac.jp/kakenhiLaTeX/)
 layout to help applicants draft the part of the research proposal uploaded as
 Form S-21. [Preview the blank seven-page document](preview.pdf).
