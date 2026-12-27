@@ -1,29 +1,29 @@
-# JSPS KAKENHI Wakate: Unofficial English LaTeX Template
+# JSPS KAKENHI Wakate — Unofficial English LaTeX Template
 
-A blank English LaTeX template for the uploaded research proposal document
-for KAKENHI Early-Career Scientists (Wakate / 若手研究). It independently adapts
-the structure and layout of the Japanese application form through an
-English-customized kakenhiLaTeX project.
+**This is an independently prepared, unofficial English LaTeX template for
+KAKENHI Early-Career Scientists (Wakate / 若手研究).** JSPS has not issued,
+approved, or endorsed this template.
 
-**This is an unofficial, independently prepared template. It is not issued,
-approved, or endorsed by JSPS, and it is not an official English translation.**
+I adapted the Japanese [kakenhiLaTeX](https://www2.yukawa.kyoto-u.ac.jp/kakenhiLaTeX/)
+layout to help applicants draft the part of the research proposal uploaded as
+Form S-21. [Preview the blank seven-page document](preview.pdf).
 
-## Official Forms and Version
+## Official forms and use of JSPS materials
 
-JSPS provides official English Word and PDF forms. This repository offers a
-LaTeX alternative, not an official form or an official JSPS endorsement.
-The form engine derives from the Japanese-form kakenhiLaTeX layout; English
-instruction PDFs were inherited from the adapted source project. Their
-inclusion does not make this LaTeX package an official JSPS document.
+The three instruction blocks in `subject_headers/` and [the preview](preview.pdf)
+reproduce the wording on pages 1, 5, and 7 of the
+[official JSPS English Form S-21 (FY2027)](https://www.jsps.go.jp/file/storage/kaken_kiban_2026_g_4978/s-21_e.pdf).
+JSPS retains its rights in these materials. Permission to redistribute the
+instruction blocks has not been confirmed. Before sharing them, check the
+JSPS site policy in [Japanese](https://www.jsps.go.jp/j-sitepolicy/) or
+[English](https://www.jsps.go.jp/english/e-sitepolicy/index.html) and obtain
+permission where required. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
-- [Official JSPS application information](https://www.jsps.go.jp/english/e-grants/howtoapply.html)
-- [Official call and application forms](https://www.jsps.go.jp/j-grantsinaid/02_koubo/kiban.html)
-
-The inherited source includes a `form02_2026_header.tex` file. It has not been
-independently certified against the FY2027 or any later official form. The year
-in the original filename is retained as provenance, not a compatibility claim.
-Compare the instructions, headings, margins, font rules, and page limits with
-the official documents for your application year before submission.
+Before submitting, download the [official English application forms](https://www.jsps.go.jp/english/e-grants/grants09_kiban.html)
+for your application year. Check the headings, instructions, margins, font
+sizes, and page limits against the official form. The filename
+`form02_2026_header.tex` comes from the original project. This template has
+not been certified for any application year.
 
 ## Contents
 
