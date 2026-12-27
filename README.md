@@ -4,7 +4,7 @@
 KAKENHI Early-Career Scientists (Wakate / 若手研究).** JSPS has not issued,
 approved, or endorsed this template.
 
-To create your own copy on GitHub, click **Use this template** above the file list and select **Create a new repository**.
+Click **[Use this template](https://github.com/new?template_owner=YE-NONO&template_name=jsps-wakate-english-latex-template)** to create your own copy on GitHub.
 
 > I prepared this template for my own use and share it freely for reference, but I take no responsibility for any errors or problems arising from its use.
 
